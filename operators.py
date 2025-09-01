@@ -1,0 +1,12 @@
+a = int(input("A :"))
+b = int(input("B :"))
+print(a & b)
+print(a | b )
+print(a ^ b)
+print( ~ b )
+"""print(a & b)
+print(a | b)
+print(a ^ b)
+print(~a)
+print(a>>b)
+print(a<<b)"""
